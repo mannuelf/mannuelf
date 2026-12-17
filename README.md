@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there
 
 I am a Software Engineer, working @ [Storebrand](https://storebrand.no) in Oslo. I enjoy building web applications.
 
