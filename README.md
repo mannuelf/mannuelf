@@ -6,3 +6,5 @@ I am a Software Engineer, working @ [Storebrand](https://storebrand.no) in Oslo.
 
 
 [www.mannuelferreira.com](https://mannuelferreira.com)
+
+[![Mannuel Ferreira profile views](https://u8views.com/api/v1/github/profiles/210504/views/day-week-month-total-count.svg)](https://u8views.com/github/mannuelf)
